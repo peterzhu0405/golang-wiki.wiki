@@ -93,7 +93,8 @@ func main(){
 bool类型  只能存 true 和false
 相关操作符号 ！ && ｜｜   非   与   或
 
-数字类型   int  int8  int16 int32 int64    1   2   3   4  个字节   uint8  uint16 uint32 uint64 float32 float64
+数字类型   int  int8  int16 int32 int64    1   2   4   8  个字节   uint8  uint16 uint32 uint64   无符号整数 
+float32 float64 浮点数
 类型转换  type(variable)    var a int=8    var  b int32=int32(a) 只有同一类型的操作
 字符类型   var a byte
 字符串类型  var str string
